@@ -1,0 +1,40 @@
+# Credenziali e configurazione
+.env
+.env.local
+*.key
+
+# Sessioni Telegram
+bot.session
+bot.session-journal
+
+# File temporanei
+downloads/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente virtuale
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test e coverage
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Build
+dist/
+build/
+*.egg-info/
